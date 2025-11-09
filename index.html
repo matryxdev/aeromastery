@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>AeroMastery - Master Aviation History</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -118,35 +121,49 @@
 
     <div id="welcomePopup" class="modal-overlay">
         <div class="modal-card welcome-modal">
-            <div class="modal-header">
-                <h2>Welcome to AeroMastery v2.0</h2>
-                <p>Stunning new design with complete aviation content</p>
+            <div class="welcome-hero">
+                <div class="welcome-icon">✈️</div>
+                <h2>Welcome to AeroMastery</h2>
+                <p class="welcome-tagline">Your professional aviation education platform</p>
+            </div>
+            <div class="welcome-stats">
+                <div class="welcome-stat">
+                    <div class="stat-number">19</div>
+                    <div class="stat-label">Expert Courses</div>
+                </div>
+                <div class="welcome-stat">
+                    <div class="stat-number">90+</div>
+                    <div class="stat-label">Quiz Questions</div>
+                </div>
+                <div class="welcome-stat">
+                    <div class="stat-number">6</div>
+                    <div class="stat-label">Categories</div>
+                </div>
             </div>
             <div class="welcome-features">
-                <div class="feature-card">
-                    <div class="feature-icon">🎯</div>
-                    <h3>Full Content</h3>
-                    <p>Complete courses and quizzes</p>
+                <div class="welcome-feature">
+                    <div class="feature-icon-small">📚</div>
+                    <div class="feature-text">
+                        <h4>Comprehensive Content</h4>
+                        <p>From Wright Brothers to modern jets</p>
+                    </div>
                 </div>
-                <div class="feature-card">
-                    <div class="feature-icon">✨</div>
-                    <h3>Amazing Effects</h3>
-                    <p>Glow and glassmorphism</p>
+                <div class="welcome-feature">
+                    <div class="feature-icon-small">🎯</div>
+                    <div class="feature-text">
+                        <h4>Interactive Learning</h4>
+                        <p>Quizzes and achievements system</p>
+                    </div>
                 </div>
-                <div class="feature-card">
-                    <div class="feature-icon">⭐</div>
-                    <h3>AeroPoints</h3>
-                    <p>Earn points and unlock content</p>
-                </div>
-                <div class="feature-card">
-                    <div class="feature-icon">🏆</div>
-                    <h3>Achievements</h3>
-                    <p>Track your progress</p>
+                <div class="welcome-feature">
+                    <div class="feature-icon-small">📱</div>
+                    <div class="feature-text">
+                        <h4>Mobile Optimized</h4>
+                        <p>Learn anywhere, anytime</p>
+                    </div>
                 </div>
             </div>
-            <div class="modal-actions">
-                <button class="btn-primary" id="closeWelcome">Start Learning</button>
-            </div>
+            <button class="btn-primary btn-welcome" id="closeWelcome">Begin Your Journey</button>
         </div>
     </div>
 
